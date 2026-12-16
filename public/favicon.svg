@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aniket Bhondve monogram">
+  <rect width="64" height="64" fill="#08080a" />
+  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#f3efe6" stroke-width="2" />
+  <rect x="2" y="54" width="60" height="8" fill="#c81018" />
+  <text
+    x="32"
+    y="39"
+    text-anchor="middle"
+    fill="#f3efe6"
+    font-family="Arial, Helvetica, sans-serif"
+    font-weight="800"
+    font-size="25"
+    letter-spacing="1"
+  >
+    AB
+  </text>
+</svg>

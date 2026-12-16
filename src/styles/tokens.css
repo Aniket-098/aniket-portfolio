@@ -1,0 +1,31 @@
+:root {
+  /* Data-Ink, Black & Crimson Palette */
+  --ink-black: #08080a;
+  --ink-surface: #101014;
+  --ink-card: #141419;
+  --ink-crimson: #c81018;
+  --ink-crimson-deep: #8b0a10;
+  --ink-paper: #f3efe6;
+  --ink-paper-dim: rgba(243, 239, 230, 0.72);
+  --ink-paper-muted: rgba(243, 239, 230, 0.48);
+  --ink-grid: rgba(243, 239, 230, 0.09);
+  --ink-border: rgba(243, 239, 230, 0.18);
+  --ink-border-strong: rgba(243, 239, 230, 0.38);
+
+  /* Typography */
+  --font-display: 'Syne', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --nav-height: 72px;
+  --radius-sharp: 2px;
+
+  /* Layers */
+  --z-grid: 1;
+  --z-content: 10;
+  --z-nav: 50;
+  --z-loader: 100;
+  --z-cursor: 120;
+}

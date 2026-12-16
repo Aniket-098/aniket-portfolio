@@ -1,0 +1,5 @@
+Place your actual resume PDF in this folder and name it:
+
+  resume.pdf
+
+Once placed here (`public/resume.pdf`), the "Download Resume" buttons across the site will download `/resume.pdf` automatically.
